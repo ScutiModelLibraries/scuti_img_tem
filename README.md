@@ -17,7 +17,7 @@ the checkpoint is read.
 ## Install
 
 ```bash
-uv add "scuti-img-tem @ git+https://github.com/ScutiModelServices/IMG_TEM_Model.git"
+uv add "scuti-img-tem @ git+https://github.com/ModelLibraries/scuti_img_tem.git"
 ```
 
 Torch must come from the CUDA 12.6 index, or you get a CPU-only build. These two
